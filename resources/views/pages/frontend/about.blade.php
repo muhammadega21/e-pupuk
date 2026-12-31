@@ -5,7 +5,7 @@
             <div class="mb-6">
                 <h1 class="text-xl font-bold">Tentang Kami</h1>
                 <p class="text-sm text-gray-500 mt-1">
-                    Mengenal lebih dekat Agro Lestarindo
+                    Mengenal lebih dekat E-Pupuk
                 </p>
             </div>
 
@@ -15,7 +15,7 @@
 
                     <!-- Deskripsi -->
                     <p class="text-sm leading-relaxed">
-                        <strong>Agro Lestarindo</strong> Lorem ipsum dolor, sit amet consectetur adipisicing elit.
+                        <strong>E-Pupuk</strong> Lorem ipsum dolor, sit amet consectetur adipisicing elit.
                         Doloremque ratione itaque voluptate nobis distinctio quisquam nisi, quod laboriosam totam, non
                         molestiae exercitationem rem atque eveniet, deserunt neque natus adipisci eum iusto ad? Id quis
                         ea pariatur reiciendis. Saepe, porro labore?
@@ -44,7 +44,7 @@
 
                     <!-- Keunggulan -->
                     <div>
-                        <h2 class="font-semibold text-base mb-2">Mengapa Memilih Agro Lestarindo?</h2>
+                        <h2 class="font-semibold text-base mb-2">Mengapa Memilih E-Pupuk?</h2>
                         <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-sm">
                             <div role="alert" class="alert alert-success">
                                 <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 shrink-0 stroke-current"
@@ -83,7 +83,7 @@
 
                     <!-- Penutup -->
                     <p class="text-sm leading-relaxed">
-                        Dengan semangat <strong>“Tumbuh Bersama Petani”</strong>, Agro Lestarindo
+                        Dengan semangat <strong>“Tumbuh Bersama Petani”</strong>, E-Pupuk
                         terus berinovasi untuk menghadirkan solusi pertanian terbaik demi masa depan
                         pertanian Indonesia yang lebih maju dan lestari.
                     </p>

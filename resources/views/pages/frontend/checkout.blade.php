@@ -238,10 +238,10 @@
             const rekeningNumber = document.getElementById('rekening-number');
 
             const rekeningList = {
-                bri: 'BRI - 1234 5678 9101 a.n Agro Lestarindo',
-                bni: 'BNI - 1122 3344 5566 a.n Agro Lestarindo',
-                mandiri: 'Mandiri - 8877 6655 4433 a.n Agro Lestarindo',
-                bca: 'BCA - 9999 8888 7777 a.n Agro Lestarindo'
+                bri: 'BRI - 1234 5678 9101 a.n E-Pupuk',
+                bni: 'BNI - 1122 3344 5566 a.n E-Pupuk',
+                mandiri: 'Mandiri - 8877 6655 4433 a.n E-Pupuk',
+                bca: 'BCA - 9999 8888 7777 a.n E-Pupuk'
             };
 
             bankSelect.addEventListener('change', function() {

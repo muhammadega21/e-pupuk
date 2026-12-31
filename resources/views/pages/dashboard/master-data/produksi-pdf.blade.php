@@ -103,7 +103,7 @@
 <body>
 
     <div class="header">
-        <h2>PT. Agro Lestarindo</h2>
+        <h2>PT. E-Pupuk</h2>
         <p><strong>Laporan Produksi</strong></p>
     </div>
 

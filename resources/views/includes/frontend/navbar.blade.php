@@ -1,6 +1,6 @@
 <nav class="h-max md:h-20 w-full border-b border-gray-300 p-5 md:px-20 bg-white">
     <div class="flex gap-x-10 items-center justify-between h-full w-full">
-        <a href="{{ route('home') }}" class="text-nowrap font-bold text-2xl text-primary">Agro Lestarindo</a>
+        <a href="{{ route('home') }}" class="text-nowrap font-bold text-2xl text-primary">E-Pupuk</a>
         <div class="flex items-center">
             <div class="nav-menu border-r-2 border-gray-200 pe-4 hidden md:flex gap-x-5">
                 <a href="{{ route('home') }}"
